@@ -115,3 +115,9 @@ Jangan lupa isi link GitHub, Google Drive, dan Wasmer di **Lembar Identitas** se
 - Gambar konten bawaan (artikel, layanan, galeri) adalah ilustrasi di `public/images/seed/`. Silakan ganti dengan foto asli lewat panel admin.
 - Alamat, nomor WhatsApp, email, dan akun sosial media di Profil Perusahaan masih contoh — ubah lewat menu **Profil Perusahaan**.
 - Password admin dapat diganti di menu **Pengaturan Akun**.
+
+---
+
+## 7. Deploy ke Wasmer (bonus)
+
+Ikuti langkah lengkap di **`DEPLOY_WASMER.md`**. File database khusus hosting: `database/affiliate_hub_wasmer.sql`.
